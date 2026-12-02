@@ -1,17 +1,36 @@
 {
-"name": "OSデータベース",
-"short_name": "OSデータベース",
-"description": "OSデータベースアプリ",
-"start_url": "./index.html",
-"display": "standalone",
-"background_color": "#ffffff",
-"theme_color": "#1e88e5",
-"icons": [
-{
-"src": "icon.png",
-"sizes": "192x192 512x512",
-"type": "image/png",
-"purpose": "any maskable"
-}
-]
+  "name": "OSデータベース",
+  "short_name": "OSデータベース",
+  "description": "OSデータベースを直接開くPWA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#1e88e5",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "shortcuts": [
+    {
+      "name": "通知設定",
+      "short_name": "通知設定",
+      "url": "./index.html?settings=notifications",
+      "icons": [{ "src": "icon.png", "sizes": "192x192" }]
+    }
+  ]
 }
